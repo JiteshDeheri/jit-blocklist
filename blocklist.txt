@@ -100,3 +100,4 @@
 ||xhamster.me^$all
 /^https?:\/\/[^\/?#]*(porn|xxx|xhamster|xvideos|xnxx)/$all
 ||qfber.buzz^
+/^https?:\/\/[^\/?#]*(xhamster|xh)[0-9]+\./$all
