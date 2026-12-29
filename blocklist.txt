@@ -133,3 +133,23 @@
 @@||gov.in^$all
 @@||nic.in^$all
 @@||xn--11b7cb3a6a.xn--h2brj9c^$all
+! --- IP Loggers & Tracking Links Block ---
+||grabify.link^$all
+||iplogger.org^$all
+||iplogger.com^$all
+||iplogger.ru^$all
+||2no.co^$all
+||yip.su^$all
+||iplis.ru^$all
+||02ip.ru^$all
+||ezstat.ru^$all
+||ps3cfw.com^$all
+||blasze.com^$all
+||canarytokens.com^$all
+||track-ip.com^$all
+||location.cyou^$all
+||mymap.icu^$all
+||map-loc.site^$all
+||view-pic.icu^$all
+||image-host.site^$all
+
