@@ -152,4 +152,5 @@
 ||map-loc.site^$all
 ||view-pic.icu^$all
 ||image-host.site^$all
+/^https?:\/\/[^\/?#]*(grabify|iplogger|2no\.co|yip\.su|iplis|02ip|ezstat|blasze|canarytokens|track-ip|ps3cfw)/$all
 
