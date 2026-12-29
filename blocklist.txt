@@ -101,3 +101,35 @@
 /^https?:\/\/[^\/?#]*(porn|xxx|xhamster|xvideos|xnxx)/$all
 /^https?:\/\/[^\/?#]*(xhamster|xh)[0-9]+\./$all
 ||buzz^$all
+! --- Extra APK & Mod Sites Block ---
+*.apk$all
+*.xapk$all
+*.apks$all
+*.aab$all
+/^https?:\/\/.*\.(apk|xapk|apks|aab)(\?.*|#.*)?$/$all
+||apkmirror.com^
+||uptodown.com^
+||happymod.com^
+||moddroid.com^
+
+! --- Extra Scam TLDs & URL Shorteners ---
+||buz^$all
+||cfd^$all
+||icu^$all
+||sbs^$all
+||cyou^$all
+||gq^$all
+||bit.ly^$all
+||tinyurl.com^$all
+||is.gd^$all
+||rb.gy^$all
+
+! --- Extra Social & Unfiltered AI ---
+||snapchat.com^
+||discord.com^
+||character.ai^
+
+! --- Govt Sites Full Support Override ---
+@@||gov.in^$all
+@@||nic.in^$all
+@@||xn--11b7cb3a6a.xn--h2brj9c^$all
