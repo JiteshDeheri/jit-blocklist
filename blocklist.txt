@@ -1,0 +1,49 @@
+! Title: Family Safe Blocklist
+! Description: Social media, APK, adult, dating and gambling
+! Expires: 4 hours
+
+! --- Social media (WhatsApp और YouTube खुले) ---
+||facebook.com^
+||fb.com^
+||fb.watch^
+||messenger.com^
+||instagram.com^
+||threads.net^
+||threads.com^
+||snapchat.com^
+||tiktok.com^
+||x.com^
+||twitter.com^
+||reddit.com^
+
+! --- Adult (बाकी हज़ारों साइट OISD NSFW लिस्ट से) ---
+||pornhub.com^
+||xvideos.com^
+||xnxx.com^
+||xhamster.com^
+||redtube.com^
+||youporn.com^
+||onlyfans.com^
+||chaturbate.com^
+||stripchat.com^
+
+! --- Dating / random chat ---
+||tinder.com^
+||bumble.com^
+||omegle.com^
+||ome.tv^
+
+! --- Betting / gambling ---
+||stake.com^
+||1xbet.com^
+||bet365.com^
+||parimatch.com^
+
+! --- APK डाउनलोड लिंक ---
+.apk^$all
+.xapk^$all
+.apks^$all
+||apkpure.com^
+||apkcombo.com^
+
+! --- अपने पकड़े हुए phishing domain नीचे जोड़ें ---
