@@ -153,3 +153,69 @@
 ||view-pic.icu^$all
 ||image-host.site^$all
 /^https?:\/\/[^\/?#]*(grabify|iplogger|2no\.co|yip\.su|iplis|02ip|ezstat|blasze|canarytokens|track-ip|ps3cfw)/$all
+
+! ==========================================================
+! --- NEW ADDITIONS & UBLOCK SYNTAX FIXES (JAN 2027) ---
+! ==========================================================
+
+! --- 1. Upar ke APK & TLD Rules ka uBlock Fix (Overwrite) ---
+/\.apk(\?|#|$)/$doc,subdocument,other
+/\.xapk(\?|#|$)/$doc,subdocument,other
+/\.apks(\?|#|$)/$doc,subdocument,other
+/\.aab(\?|#|$)/$doc,subdocument,other
+/\.msi(\?|#|$)/$doc,subdocument,other
+*://*.xxx/*$all
+*://*.porn/*$all
+*://*.sex/*$all
+*://*.adult/*$all
+*://*.buzz/*$all
+*://*.buz/*$all
+*://*.cfd/*$all
+*://*.icu/*$all
+*://*.sbs/*$all
+*://*.cyou/*$all
+*://*.gq/*$all
+
+! --- 2. 2027 Ke Latest Phishing & AI Scam TLDs ---
+*://*.xin/*$all
+*://*.bond/*$all
+*://*.top/*$all
+*://*.xyz/*$all
+*://*.click/*$all
+*://*.help/*$all
+*://*.vip/*$all
+*://*.qpon/*$all
+*://*.zip/*$all
+*://*.mov/*$all
+*://*.loan/*$all
+*://*.win/*$all
+*://*.work/*$all
+*://*.support/*$all
+
+! --- 3. Indian Fake Govt, Challan, Yojana & KYC Scams ---
+! (Asli .gov.in aur .nic.in upar whitelist hain, isliye sirf fake sites block hongi)
+/^https?:\/\/[^\/?#]*(parivahan|echallan|pasvahan|pmyojana|pm-yojana|freerecharge|free-recharge|pm-kisan|pmkisan).*\.(com|in|org|net|site|online|shop|store|info)/$all
+/^https?:\/\/[^\/?#]*(fastag|indiapost|rto-challan|kyc-update|sbi-kyc|hdfc-kyc|icici-kyc|axis-kyc|pnb-kyc)/$all
+
+! --- 4. Free Cloud & Tunnel Phishing Links (AI Scammers Favorite) ---
+||trycloudflare.com^$all
+||ngrok-free.app^$all
+||ngrok.io^$all
+||duckdns.org^$all
+||pages.dev^$all
+||workers.dev^$all
+
+! --- 5. Extra URL Shorteners (WhatsApp/SMS Scam Links) ---
+||cutt.ly^$all
+||shorturl.at^$all
+||t.ly^$all
+||rebrand.ly^$all
+||ow.ly^$all
+||v.gd^all
+||linktr.ee^$all
+
+! --- 6. Remote Screen Share Tools (Digital Arrest / Bank Fraud) ---
+||anydesk.com^$all
+||teamviewer.com^$all
+||rustdesk.com^$all
+||airdroid.com^$all
