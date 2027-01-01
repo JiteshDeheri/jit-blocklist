@@ -1,139 +1,157 @@
 ! Title: JIT Blocklist
 ! Description: JIT family protection list
 ! Expires: 4 hours
+! Last modified: 2027-01-01
 
-! --- Facebook और Instagram (WhatsApp खुला) ---
-||facebook.com^
-||fb.com^
-||fb.watch^
-||messenger.com^
-||instagram.com^
+! ===== 1. OFFICIAL WHITELIST =====
+! Govt (gov.in, nic.in, सरकार.भारत) aur Banks (.bank.in)
+@@||gov.in^$all
+@@||nic.in^$all
+@@||xn--11b7cb3a6a.xn--h2brj9c^$all
+@@||bank.in^$all
+! Instagram
+@@||instagram.com^$all
+@@||cdninstagram.com^$all
+@@||ig.me^$all
+@@||instagr.am^$all
+! Facebook
+@@||facebook.com^$all
+@@||fb.com^$all
+@@||fb.me^$all
+@@||fb.watch^$all
+@@||fbcdn.net^$all
+@@||fbsbx.com^$all
+@@||facebook.net^$all
+@@||messenger.com^$all
+! Google / Gmail
+@@||google.com^$all
+@@||gmail.com^$all
+@@||gstatic.com^$all
+@@||googleapis.com^$all
+! Email, WhatsApp, Bank aur Payment (official)
+@@||whatsapp.com^$all
+@@||whatsapp.net^$all
+@@||wa.me^$all
+@@||whatsapp.biz^$all
+@@||outlook.com^$all
+@@||hotmail.com^$all
+@@||live.com^$all
+@@||office.com^$all
+@@||microsoft.com^$all
+@@||microsoftonline.com^$all
+@@||yahoo.com^$all
+@@||proton.me^$all
+@@||zoho.com^$all
+@@||zoho.in^$all
+@@||sbi.co.in^$all
+@@||onlinesbi.sbi^$all
+@@||onlinesbi.com^$all
+@@||sbicard.com^$all
+@@||hdfcbank.com^$all
+@@||hdfclife.com^$all
+@@||hdfcergo.com^$all
+@@||icicibank.com^$all
+@@||icicidirect.com^$all
+@@||iciciprulife.com^$all
+@@||icicilombard.com^$all
+@@||axisbank.com^$all
+@@||axisbank.co.in^$all
+@@||kotak.com^$all
+@@||kotaksecurities.com^$all
+@@||pnbindia.in^$all
+@@||netpnb.com^$all
+@@||bankofbaroda.in^$all
+@@||bobibanking.com^$all
+@@||canarabank.com^$all
+@@||unionbankofindia.co.in^$all
+@@||bankofindia.co.in^$all
+@@||centralbankofindia.co.in^$all
+@@||indianbank.in^$all
+@@||bankofmaharashtra.in^$all
+@@||iob.in^$all
+@@||iobnet.co.in^$all
+@@||ucobank.com^$all
+@@||idbibank.in^$all
+@@||yesbank.in^$all
+@@||indusind.com^$all
+@@||idfcfirstbank.com^$all
+@@||federalbank.co.in^$all
+@@||bandhanbank.com^$all
+@@||rblbank.com^$all
+@@||paytm.com^$all
+@@||phonepe.com^$all
+@@||npci.org.in^$all
+@@||irctc.co.in^$all
+@@||irctctourism.com^$all
+! Google par bane fake pages band
+||sites.google.com^$all,important
+||storage.googleapis.com^$doc,important
 
-! --- Adult (बाकी के लिए nsfw.oisd.nl भी जोड़ें) ---
-||pornhub.com^
-||xvideos.com^
-||xnxx.com^
-||xhamster.com^
-||redtube.com^
-||youporn.com^
-||tube8.com^
-||spankbang.com^
-||eporner.com^
-||beeg.com^
-||tnaflix.com^
-||porn.com^
-||youjizz.com^
-||brazzers.com^
-||onlyfans.com^
-||fansly.com^
-||chaturbate.com^
-||stripchat.com^
-||livejasmin.com^
-||bongacams.com^
-||cam4.com^
-||camsoda.com^
-||nhentai.net^
-||hanime.tv^
-||rule34.xxx^
-||x.com^
-||twitter.com^
-||reddit.com^
-||xxx^
-||porn^
-||sex^
-||adult^
-
-! --- Dating और random chat ---
-||tinder.com^
-||bumble.com^
-||hinge.co^
-||badoo.com^
-||okcupid.com^
-||happn.com^
-||pof.com^
-||match.com^
-||meetme.com^
-||skout.com^
-||tagged.com^
-||grindr.com^
-||feeld.co^
-||adultfriendfinder.com^
-||ashleymadison.com^
-||zoosk.com^
-||eharmony.com^
-||aislemeet.com^
-||quackquack.in^
-||truelymadly.com^
-||woo.com^
-||omegle.com^
-||ome.tv^
-||azarlive.com^
-||chatroulette.com^
-||chatrandom.com^
-||camsurf.com^
-||monkey.app^
-
-! --- Betting / gambling ---
-||stake.com^
-||1xbet.com^
-||bet365.com^
-||parimatch.com^
-
-! --- APK डाउनलोड ---
-.apk^$all
-.xapk^$all
-.apks^$all
-||apkpure.com^
-||apkcombo.com^
-
-! --- दूसरे अक्षरों वाले (नक़ली दिखने वाले) domain ---
+! ===== 2. SOCIAL & ACCOUNT PHISHING =====
+/^https?:\/\/[^\/?#]*(instagram|insta-|instagr|ig-login|ig-verify|ig-support|ig-badge|ig-help|facebook|fb-login|fb-verify|fb-support|fb-security|fb-help|accounts-google|google-account|google-login|google-verify|google-security|gmail-login|gmail-verify|gmail-support|gmail-security|drive-google-login)/$all
+! Lookalike (dusri lipi) domains
 /^https?:\/\/[^\/?#]*xn--/$all
 
-! --- सरकारी साइट हमेशा खुली ---
-@@||gov.in^$document
-@@||nic.in^$document
-@@||xn--11b7cb3a6a.xn--h2brj9c^$document
+! ===== 3. GOVT, CHALLAN, YOJANA & BANK SCAMS =====
+/^https?:\/\/[^\/?#]*(parivahan|e-?challan|pasvahan|pm-?yojana|pm-?kisan|kamal-?yojana|free-?recharge|fastag|indiapost|rto-challan|uidai|aadhaar-update|pan-update|kyc-update|upi-verify|netbanking-login|rewards-point|redeem-point|gov-in)/$all
+/^https?:\/\/[^\/?#]*(sbi|hdfc|icici|axis|pnb)[^\/?#]*(kyc|reward|verify|update|login)/$all
+||scigovinjudicial.com^$all
 
-! --- अपने पकड़े हुए phishing domain नीचे जोड़ें ---
-||xxx18hot.com^$all
-||xhamster.desi^$all
-||xhamster.me^$all
-/^https?:\/\/[^\/?#]*(porn|xxx|xhamster|xvideos|xnxx)/$all
-/^https?:\/\/[^\/?#]*(xhamster|xh)[0-9]+\./$all
-||buzz^$all
-! --- Extra APK & Mod Sites Block ---
-*.apk$all
-*.xapk$all
-*.apks$all
-*.aab$all
-/^https?:\/\/.*\.(apk|xapk|apks|aab)(\?.*|#.*)?$/$all
-||apkmirror.com^
-||uptodown.com^
-||happymod.com^
-||moddroid.com^
+! ===== 3B. WHATSAPP, EMAIL, BANK NAAM WALE NAKLI DOMAIN =====
+/^https?:\/\/[^\/?#]*(whatsapp|whats-app|watsapp|whatsap|gmail|g00gle|hotmail)/$all
+/^https?:\/\/[^\/?#]*(outlook|yahoo|microsoft)[^\/?#]*(login|verify|secure|support|update)/$all
+/^https?:\/\/[^\/?#]*(onlinesbi|yonosbi|sbibank|sbicard|sbi-|-sbi|hdfc|icici|axisbank|axis-bank|kotak|pnbindia|pnb-|pnbbank|bankofbaroda|bobibanking|canarabank|canara-bank|unionbank|bankofindia|indianbank|bankofmaharashtra|ucobank|idbibank|yesbank|indusind|idfcfirst|federalbank|bandhanbank|rblbank)/$all
+/^https?:\/\/[^\/?#]*(paytm|phonepe|irctc|incometax)/$all
 
-! --- Extra Scam TLDs & URL Shorteners ---
-||buz^$all
-||cfd^$all
-||icu^$all
-||sbs^$all
-||cyou^$all
-||gq^$all
+! ===== 4. APK & MOD SITES =====
+/\.(apk|xapk|apks|aab|msi)(\?|#|$)/$all
+||apkpure.com^$all
+||apkcombo.com^$all
+||apkmirror.com^$all
+||uptodown.com^$all
+||happymod.com^$all
+||moddroid.com^$all
+
+! ===== 5. TUNNELS, FREE HOSTING & SHORTENERS =====
+||trycloudflare.com^$all
+||ngrok-free.app^$all
+||ngrok.io^$all
+||ngrok.app^$all
+||loca.lt^$all
+||serveo.net^$all
+||duckdns.org^$all
+||pages.dev^$all
+||workers.dev^$all
+||r2.dev^$all
+||web.app^$all
+||firebaseapp.com^$all
+||vercel.app^$all
+||netlify.app^$all
+||github.io^$all
+||blogspot.com^$all
+||weebly.com^$all
 ||bit.ly^$all
 ||tinyurl.com^$all
 ||is.gd^$all
 ||rb.gy^$all
+||cutt.ly^$all
+||shorturl.at^$all
+||t.ly^$all
+||rebrand.ly^$all
+||ow.ly^$all
+||v.gd^$all
+||linktr.ee^$all
 
-! --- Extra Social & Unfiltered AI ---
-||snapchat.com^
-||discord.com^
-||character.ai^
+! ===== 6. REMOTE ACCESS (Digital Arrest) =====
+||anydesk.com^$all
+||teamviewer.com^$all
+||rustdesk.com^$all
+||airdroid.com^$all
 
-! --- Govt Sites Full Support Override ---
-@@||gov.in^$all
-@@||nic.in^$all
-@@||xn--11b7cb3a6a.xn--h2brj9c^$all
-! --- IP Loggers & Tracking Links Block ---
+! ===== 7. SCAM & ADULT TLDs =====
+/^https?:\/\/[^\/?#]*\.(xxx|porn|sex|adult|buzz|buz|cfd|icu|sbs|cyou|gq|xin|bond|top|xyz|click|help|vip|qpon|zip|mov|loan|win|work|support)(:[0-9]+)?([\/?#]|$)/$all
+
+! ===== 8. IP LOGGERS & TRACKING =====
 ||grabify.link^$all
 ||iplogger.org^$all
 ||iplogger.com^$all
@@ -154,68 +172,81 @@
 ||image-host.site^$all
 /^https?:\/\/[^\/?#]*(grabify|iplogger|2no\.co|yip\.su|iplis|02ip|ezstat|blasze|canarytokens|track-ip|ps3cfw)/$all
 
-! ==========================================================
-! --- NEW ADDITIONS & UBLOCK SYNTAX FIXES (JAN 2027) ---
-! ==========================================================
+! ===== 9. ADULT (18+) =====
+! Baaki adult sites ke liye uBlock mein nsfw.oisd.nl list bhi jodein
+||pornhub.com^$all
+||xvideos.com^$all
+||xnxx.com^$all
+||xhamster.com^$all
+||xhamster.desi^$all
+||xhamster.me^$all
+||xxx18hot.com^$all
+||redtube.com^$all
+||youporn.com^$all
+||tube8.com^$all
+||spankbang.com^$all
+||eporner.com^$all
+||beeg.com^$all
+||tnaflix.com^$all
+||porn.com^$all
+||youjizz.com^$all
+||brazzers.com^$all
+||onlyfans.com^$all
+||fansly.com^$all
+||chaturbate.com^$all
+||stripchat.com^$all
+||livejasmin.com^$all
+||bongacams.com^$all
+||cam4.com^$all
+||camsoda.com^$all
+||nhentai.net^$all
+||hanime.tv^$all
+||rule34.xxx^$all
+/^https?:\/\/[^\/?#]*(porn|xxx|xhamster|xvideos|xnxx)/$all
+/^https?:\/\/[^\/?#]*(xhamster|xh)[0-9]+\./$all
 
-! --- 1. Upar ke APK & TLD Rules ka uBlock Fix (Overwrite) ---
-/\.apk(\?|#|$)/$doc,subdocument,other
-/\.xapk(\?|#|$)/$doc,subdocument,other
-/\.apks(\?|#|$)/$doc,subdocument,other
-/\.aab(\?|#|$)/$doc,subdocument,other
-/\.msi(\?|#|$)/$doc,subdocument,other
-*://*.xxx/*$all
-*://*.porn/*$all
-*://*.sex/*$all
-*://*.adult/*$all
-*://*.buzz/*$all
-*://*.buz/*$all
-*://*.cfd/*$all
-*://*.icu/*$all
-*://*.sbs/*$all
-*://*.cyou/*$all
-*://*.gq/*$all
+! --- Social & Unfiltered AI ---
+||x.com^$all
+||twitter.com^$all
+||reddit.com^$all
+||snapchat.com^$all
+||discord.com^$all
+||character.ai^$all
 
-! --- 2. 2027 Ke Latest Phishing & AI Scam TLDs ---
-*://*.xin/*$all
-*://*.bond/*$all
-*://*.top/*$all
-*://*.xyz/*$all
-*://*.click/*$all
-*://*.help/*$all
-*://*.vip/*$all
-*://*.qpon/*$all
-*://*.zip/*$all
-*://*.mov/*$all
-*://*.loan/*$all
-*://*.win/*$all
-*://*.work/*$all
-*://*.support/*$all
+! --- Dating & Random Chat ---
+||tinder.com^$all
+||bumble.com^$all
+||hinge.co^$all
+||badoo.com^$all
+||okcupid.com^$all
+||happn.com^$all
+||pof.com^$all
+||match.com^$all
+||meetme.com^$all
+||skout.com^$all
+||tagged.com^$all
+||grindr.com^$all
+||feeld.co^$all
+||adultfriendfinder.com^$all
+||ashleymadison.com^$all
+||zoosk.com^$all
+||eharmony.com^$all
+||aislemeet.com^$all
+||quackquack.in^$all
+||truelymadly.com^$all
+||woo.com^$all
+||omegle.com^$all
+||ome.tv^$all
+||azarlive.com^$all
+||chatroulette.com^$all
+||chatrandom.com^$all
+||camsurf.com^$all
+||monkey.app^$all
 
-! --- 3. Indian Fake Govt, Challan, Yojana & KYC Scams ---
-! (Asli .gov.in aur .nic.in upar whitelist hain, isliye sirf fake sites block hongi)
-/^https?:\/\/[^\/?#]*(parivahan|echallan|pasvahan|pmyojana|pm-yojana|freerecharge|free-recharge|pm-kisan|pmkisan).*\.(com|in|org|net|site|online|shop|store|info)/$all
-/^https?:\/\/[^\/?#]*(fastag|indiapost|rto-challan|kyc-update|sbi-kyc|hdfc-kyc|icici-kyc|axis-kyc|pnb-kyc)/$all
+! --- Betting / Gambling ---
+||stake.com^$all
+||1xbet.com^$all
+||bet365.com^$all
+||parimatch.com^$all
 
-! --- 4. Free Cloud & Tunnel Phishing Links (AI Scammers Favorite) ---
-||trycloudflare.com^$all
-||ngrok-free.app^$all
-||ngrok.io^$all
-||duckdns.org^$all
-||pages.dev^$all
-||workers.dev^$all
-
-! --- 5. Extra URL Shorteners (WhatsApp/SMS Scam Links) ---
-||cutt.ly^$all
-||shorturl.at^$all
-||t.ly^$all
-||rebrand.ly^$all
-||ow.ly^$all
-||v.gd^all
-||linktr.ee^$all
-
-! --- 6. Remote Screen Share Tools (Digital Arrest / Bank Fraud) ---
-||anydesk.com^$all
-||teamviewer.com^$all
-||rustdesk.com^$all
-||airdroid.com^$all
+! ===== APNE PAKDE HUE PHISHING DOMAIN NEECHE JODEIN =====
