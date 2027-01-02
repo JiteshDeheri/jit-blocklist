@@ -1,7 +1,7 @@
-! Title: JIT Blocklist
+ ! Title: JIT Blocklist
 ! Description: JIT family protection list
 ! Expires: 4 hours
-! Last modified: 2027-01-01
+! Last modified: 2027-01-02
 
 ! ===== 1. OFFICIAL WHITELIST =====
 ! Govt (gov.in, nic.in, सरकार.भारत) aur Banks (.bank.in)
@@ -50,6 +50,10 @@
 @@||hdfcbank.com^$all
 @@||hdfclife.com^$all
 @@||hdfcergo.com^$all
+@@||hdfcsec.com^$all
+@@||hdfcfund.com^$all
+@@||icicipruamc.com^$all
+@@||paytmmoney.com^$all
 @@||icicibank.com^$all
 @@||icicidirect.com^$all
 @@||iciciprulife.com^$all
@@ -83,18 +87,25 @@
 @@||npci.org.in^$all
 @@||irctc.co.in^$all
 @@||irctctourism.com^$all
+! Router page
+@@||192.168.0.1^$all
+@@||192.168.1.1^$all
 ! Google par bane fake pages band
 ||sites.google.com^$all,important
+||script.google.com^$doc,important
 ||storage.googleapis.com^$doc,important
 
 ! ===== 2. SOCIAL & ACCOUNT PHISHING =====
 /^https?:\/\/[^\/?#]*(instagram|insta-|instagr|ig-login|ig-verify|ig-support|ig-badge|ig-help|facebook|fb-login|fb-verify|fb-support|fb-security|fb-help|accounts-google|google-account|google-login|google-verify|google-security|gmail-login|gmail-verify|gmail-support|gmail-security|drive-google-login)/$all
 ! Lookalike (dusri lipi) domains
 /^https?:\/\/[^\/?#]*xn--/$all
+! Seedha IP address wali site
+/^https?:\/\/([0-9]{1,3}\.){3}[0-9]{1,3}([:\/]|$)/$all
 
 ! ===== 3. GOVT, CHALLAN, YOJANA & BANK SCAMS =====
 /^https?:\/\/[^\/?#]*(parivahan|e-?challan|pasvahan|pm-?yojana|pm-?kisan|kamal-?yojana|free-?recharge|fastag|indiapost|rto-challan|uidai|aadhaar-update|pan-update|kyc-update|upi-verify|netbanking-login|rewards-point|redeem-point|gov-in)/$all
 /^https?:\/\/[^\/?#]*(sbi|hdfc|icici|axis|pnb)[^\/?#]*(kyc|reward|verify|update|login)/$all
+/^https?:\/\/([^\/?#]*[^s\/?#])?(kyc|netbanking|rewardpoint)/$all
 ||scigovinjudicial.com^$all
 
 ! ===== 3B. WHATSAPP, EMAIL, BANK NAAM WALE NAKLI DOMAIN =====
@@ -148,8 +159,8 @@
 ||rustdesk.com^$all
 ||airdroid.com^$all
 
-! ===== 7. SCAM & ADULT TLDs =====
-/^https?:\/\/[^\/?#]*\.(xxx|porn|sex|adult|buzz|buz|cfd|icu|sbs|cyou|gq|xin|bond|top|xyz|click|help|vip|qpon|zip|mov|loan|win|work|support)(:[0-9]+)?([\/?#]|$)/$all
+! ===== 7. SCAM, ADULT & BETTING TLDs =====
+/^https?:\/\/[^\/?#]*\.(xxx|porn|sex|adult|bet|casino|poker|buzz|buz|cfd|icu|sbs|cyou|gq|xin|bond|top|xyz|click|help|vip|qpon|zip|mov|loan|win|work|support)(:[0-9]+)?([\/?#]|$)/$all
 
 ! ===== 8. IP LOGGERS & TRACKING =====
 ||grabify.link^$all
@@ -174,6 +185,8 @@
 
 ! ===== 9. ADULT (18+) =====
 ! Baaki adult sites ke liye uBlock mein nsfw.oisd.nl list bhi jodein
+||tubesafari.com^$all
+/^https?:\/\/[^\/?#]*t[uv]bes?[-_.0-9]*saf[a4]r[i1l]/$all
 ||pornhub.com^$all
 ||xvideos.com^$all
 ||xnxx.com^$all
@@ -234,7 +247,6 @@
 ||aislemeet.com^$all
 ||quackquack.in^$all
 ||truelymadly.com^$all
-||woo.com^$all
 ||omegle.com^$all
 ||ome.tv^$all
 ||azarlive.com^$all
@@ -243,10 +255,27 @@
 ||camsurf.com^$all
 ||monkey.app^$all
 
-! --- Betting / Gambling ---
+! ===== 10. BETTING / GAMBLING / SATTA =====
 ||stake.com^$all
 ||1xbet.com^$all
 ||bet365.com^$all
 ||parimatch.com^$all
+||betway.com^$all
+||dafabet.com^$all
+||melbet.com^$all
+||mostbet.com^$all
+||22bet.com^$all
+||10cric.com^$all
+||dream11.com^$all
+||my11circle.com^$all
+||mpl.live^$all
+||winzogames.com^$all
+||rummycircle.com^$all
+||adda52.com^$all
+||dpboss.net^$all
+! Milte-julte naam
+/^https?:\/\/[^\/?#]*(1xbet|1xbit|melbet|mostbet|22bet|betway|bet365|parimatch|dafabet|fun88|betwinner|linebet|megapari|4rabet|rajabets|lotus365|laser247|10cric|cricbet)/$all
+/^https?:\/\/[^\/?#]*(mahadev-?book|reddy-?anna|sky-?exch|satta-?matka|satta-?king|matka-?result|dpboss|casino|poker|rummy|teen-?patti|jackpot|betting|aviator-?(game|bet|predict))/$all
+/^https?:\/\/([^\/?#]*\.)?stake[0-9]*\.(com|bet|games|in)([:\/]|$)/$all
 
 ! ===== APNE PAKDE HUE PHISHING DOMAIN NEECHE JODEIN =====
